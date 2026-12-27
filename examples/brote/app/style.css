@@ -1,0 +1,66 @@
+:root {
+  --ink: #17261d; --muted: #5c6b61; --line: #dbe4dc; --bg: #f3f7f3; --leaf: #1f7a45; --deep: #113d28;
+  --soil: #a8431f;
+}
+* { box-sizing: border-box; margin: 0; }
+body { display: grid; grid-template-columns: 250px 1fr; min-height: 100vh; background: var(--bg); color: var(--ink);
+  font: 17px/1.45 'Segoe UI', system-ui, sans-serif; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 10px 18px; font-weight: 600; }
+:focus-visible { outline: 3px solid #8fcfa6; outline-offset: 2px; }
+.primary { background: var(--leaf); border-color: var(--leaf); color: #fff; }
+
+.side { background: var(--deep); color: #dcebe0; padding: 32px 18px; display: flex; flex-direction: column; gap: 36px; }
+.brand { display: flex; align-items: center; gap: 12px; font-size: 27px; font-weight: 700; color: #fff; padding: 0 12px; }
+.brand svg { width: 34px; fill: #7fd39b; stroke: #7fd39b; stroke-width: 2; stroke-linecap: round; }
+nav { display: grid; gap: 6px; }
+nav button { background: none; border: 0; color: inherit; text-align: left; padding: 11px 14px; }
+nav [aria-current] { background: #1f5a3d; color: #fff; }
+.tip { margin-top: auto; font-size: 15px; color: #a9c7b4; padding: 0 12px; }
+
+main { padding: 38px 48px; max-width: 1240px; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+h1 { font-size: 36px; letter-spacing: -.02em; line-height: 1.15; }
+h2 { font-size: 21px; margin-bottom: 14px; }
+#date { color: var(--muted); }
+.columns { display: grid; grid-template-columns: 1.65fr 1fr; gap: 24px; align-items: start; }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.due { display: flex; align-items: center; gap: 14px; font-size: 20px; width: max-content; padding-right: 10px; }
+.due strong { font-size: 48px; line-height: 1; color: var(--soil); }
+.due.done strong { color: var(--leaf); }
+ul, ol { list-style: none; padding: 0; }
+#due-list { margin-top: 48px; }
+#due-list li { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); }
+#due-list div { flex: 1; }
+b { display: block; font-weight: 600; font-size: 18px; }
+small { color: var(--muted); font-size: 15px; }
+.plant { width: 54px; height: 54px; border-radius: 13px; background: #e4f0e6; flex: none; }
+#log li { padding: 11px 0; border-top: 1px solid var(--line); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px; }
+.grid article { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+.grid .plant { width: 100%; height: 140px; margin-bottom: 14px; }
+
+dialog { margin: 70px auto auto; border: 0; border-radius: 20px; padding: 30px; width: 590px; color: var(--ink); box-shadow: 0 30px 80px rgba(10, 40, 25, .35); }
+dialog::backdrop { background: rgba(12, 35, 23, .5); }
+dialog label, .label { display: block; font-weight: 600; margin: 16px 0 7px; }
+input { border: 1px solid #b9c8bd; border-radius: 10px; padding: 11px 14px; background: #fff; }
+#name { width: 100%; }
+.kinds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.kinds button { padding: 10px 4px; font-size: 15px; }
+.kinds .plant { display: block; margin: 0 auto 6px; }
+.kinds [aria-checked=true] { border-color: var(--leaf); box-shadow: 0 0 0 2px var(--leaf); }
+.days { display: flex; align-items: center; gap: 12px; width: max-content; }
+#days { width: 96px; }
+.hint { background: #fdf0dc; color: #7a4208; border-radius: 10px; padding: 11px 14px; margin-top: 14px; }
+.actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 24px; }
+
+@media (max-width: 700px) {
+  body { display: block; font-size: 16px; }
+  .side { padding: 14px 16px; gap: 10px; }
+  .brand { font-size: 21px; padding: 0; } .brand svg { width: 26px; }
+  nav { display: flex; } .tip { display: none; }
+  main { padding: 22px 16px; } h1 { font-size: 27px; }
+  .columns { grid-template-columns: 1fr; }
+  dialog { width: calc(100vw - 20px); margin-top: 20px; padding: 20px; }
+}

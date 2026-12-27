@@ -1,0 +1,19 @@
+{
+  "lang": "es",
+  "locale": "es-MX",
+  "title": "Mi proyecto - Primeros pasos",
+  "voice": "es-MX-DaliaNeural",
+  "rate": "-4%",
+  "base_url": "http://localhost:3000",
+  "accent": "#facc15",
+  "cards": {
+    "intro": { "kicker": "Mi proyecto", "title": "Primeros pasos", "text": "Qué es y por dónde empezar" },
+    "outro": { "title": "Para recordar", "points": ["Primera idea", "Segunda idea"] }
+  },
+  "labels": { "title": "Estás aquí" },
+  "scenes": [
+    { "id": "01_intro", "text": "¡Hola! En este video vas a dar tus primeros pasos." },
+    { "id": "02_main", "text": "Esta es la pantalla principal. Aquí arriba, {title}el título te dice dónde estás." },
+    { "id": "03_outro", "text": "Y eso es todo. En el siguiente video damos un paso más." }
+  ]
+}

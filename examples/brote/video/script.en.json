@@ -1,0 +1,39 @@
+{
+  "lang": "en",
+  "locale": "en-US",
+  "title": "Brote - Add and water a plant",
+  "voice": "en-US-AvaNeural",
+  "rate": "-4%",
+  "serve": "../app",
+  "plant": "Window cactus",
+  "cards": {
+    "intro": {
+      "kicker": "Brote, your plant diary",
+      "title": "Add a plant and log its watering",
+      "text": "Step by step, from the Today screen"
+    },
+    "outro": {
+      "title": "Worth remembering",
+      "points": [
+        "Today tells you which plants need water",
+        "Every plant keeps its own pace",
+        "Press Water and it goes into the history"
+      ]
+    }
+  },
+  "labels": {
+    "count": "How many today",
+    "list": "Which ones",
+    "hint": "Check the days",
+    "added": "It's on your list",
+    "history": "Watering logged"
+  },
+  "scenes": [
+    { "id": "01_intro", "text": "Hi! In this video you'll add a plant to Brote, and log the first time you water it." },
+    { "id": "02_today", "text": "This is the Today screen. Here you can see {count}how many plants need water, and right below, {list}which ones they are and how often to water them." },
+    { "id": "03_new", "text": "To add one, press {button}New plant. First, {name}give it a name you'll recognize at a glance. Then {kind}choose the kind of plant: this time, a cactus." },
+    { "id": "04_warning", "text": "Take a look at {hint}this notice: a cactus needs very little water, and every four days is far too often. Change the number {days}to twenty days, and the notice goes away. Now you can {save}press Save." },
+    { "id": "05_water", "text": "Done: {added}your cactus is now on today's list. Once you've watered it, {water}press Water. It leaves the list, and {history}it's logged under Latest waterings, so nobody waters it twice." },
+    { "id": "06_outro", "text": "And that's it. Open Today every morning, water what's due, and Brote remembers the rest." }
+  ]
+}

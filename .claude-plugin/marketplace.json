@@ -1,0 +1,12 @@
+{
+  "name": "claqueta",
+  "owner": { "name": "D13G0ARJ" },
+  "metadata": { "description": "Narrated videos of your web app, made with Claude Code." },
+  "plugins": [
+    {
+      "name": "claqueta",
+      "source": "./",
+      "description": "Narrated, reproducible videos of your web app: real screen, visible cursor, AI voice and subtitles."
+    }
+  ]
+}

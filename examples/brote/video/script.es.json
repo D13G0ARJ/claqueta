@@ -1,0 +1,39 @@
+{
+  "lang": "es",
+  "locale": "es-MX",
+  "title": "Brote - Agrega y riega una planta",
+  "voice": "es-MX-DaliaNeural",
+  "rate": "-4%",
+  "serve": "../app",
+  "plant": "Cactus de la ventana",
+  "cards": {
+    "intro": {
+      "kicker": "Brote, tu diario de plantas",
+      "title": "Agrega una planta y anota su riego",
+      "text": "Paso a paso, desde la pantalla Hoy"
+    },
+    "outro": {
+      "title": "Para recordar",
+      "points": [
+        "Hoy te dice qué plantas toca regar",
+        "Cada planta lleva su propio ritmo",
+        "Al pulsar Regar, queda en el historial"
+      ]
+    }
+  },
+  "labels": {
+    "count": "Cuántas tocan hoy",
+    "list": "Cuáles son",
+    "hint": "Ojo con los días",
+    "added": "Ya está en tu lista",
+    "history": "Riego anotado"
+  },
+  "scenes": [
+    { "id": "01_intro", "text": "¡Hola! En este video vas a agregar una planta en Brote, y a dejar anotado su primer riego." },
+    { "id": "02_today", "text": "Esta es la pantalla Hoy. Aquí ves {count}cuántas plantas toca regar, y justo debajo, {list}cuáles son y cada cuánto se riegan." },
+    { "id": "03_new", "text": "Para agregar una, pulsa {button}Nueva planta. Primero {name}ponle un nombre que reconozcas de un vistazo. Después {kind}elige el tipo: en este caso, un cactus." },
+    { "id": "04_warning", "text": "Fíjate en {hint}este aviso: un cactus necesita poca agua, y cuatro días es demasiado seguido. Cambia el número {days}a veinte días, y el aviso desaparece. Ahora sí, {save}pulsa Guardar." },
+    { "id": "05_water", "text": "Listo: {added}tu cactus ya aparece en la lista de hoy. Cuando lo riegues, {water}pulsa Regar. Sale de los pendientes, y {history}queda anotado en Últimos riegos, para que nadie lo riegue dos veces." },
+    { "id": "06_outro", "text": "Y eso es todo. Abre la pantalla Hoy cada mañana, riega lo que toca, y Brote se acuerda del resto." }
+  ]
+}

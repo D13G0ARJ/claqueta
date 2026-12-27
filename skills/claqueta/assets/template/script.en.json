@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "locale": "en-US",
+  "title": "My project - First steps",
+  "voice": "en-US-AvaNeural",
+  "rate": "-4%",
+  "base_url": "http://localhost:3000",
+  "accent": "#facc15",
+  "cards": {
+    "intro": { "kicker": "My project", "title": "First steps", "text": "What it is and where to start" },
+    "outro": { "title": "Worth remembering", "points": ["First idea", "Second idea"] }
+  },
+  "labels": { "title": "You are here" },
+  "scenes": [
+    { "id": "01_intro", "text": "Hi! In this video you'll take your first steps." },
+    { "id": "02_main", "text": "This is the main screen. Up here, {title}the title tells you where you are." },
+    { "id": "03_outro", "text": "And that's it. In the next video, we'll go one step further." }
+  ]
+}
